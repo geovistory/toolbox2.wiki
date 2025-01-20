@@ -9,6 +9,10 @@ But apparently it was not continued ? Cf. the comments by Holger Knublauch [on t
 -> Take a look at the [SHACL-X](https://github.com/shacl-x) project ([Ashley Caselli](https://stackoverflow.com/users/24194661/ashley-caselli)). It's a fork of the TopBraid SHACL API version 1.3.2 where the support for SHACL-JS was reintroduced and additional features were added (such as the SHACL Python Extension). You can find examples on the docs and in the examples repository.
 -> Note FB: this code semmms to be _actively maintained_?
 
+See also: [Dynamic SHACL. Unofficial Draft 07 November 2024](https://datashapes.org/dynamic.html)
+But TopBraid isn't any more available ?! 
+
+
 
 
 ### SHACL Form React (Schimatos Project)
