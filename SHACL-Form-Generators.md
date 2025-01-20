@@ -26,15 +26,18 @@ Voir aussi les autres liens du site [https://datashapes.org/](https://datashapes
 
 <br/>
 
-### [OntoPad](https://github.com/AKSW/OntoPad)
+### OntoPad
 
+* AKSW Research Group @ University of Leipzig 
+* [OntoPad](https://github.com/AKSW/OntoPad)
 
 
 <br/>
 
 ### ULB-Darmstadt  shacl-form 
 
-[shacl-form](https://github.com/ULB-Darmstadt/shacl-form)
+* [shacl-form](https://github.com/ULB-Darmstadt/shacl-form)
+* [SHACL Form Demo](https://ulb-darmstadt.github.io/shacl-form/#intro)
 
 
 <br/>
