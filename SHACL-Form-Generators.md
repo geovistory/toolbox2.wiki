@@ -7,6 +7,7 @@ W3C Working Group Note 30 May 2017
 But apparently it was not continued ? Cf. the comments by Holger Knublauch [on this stackoverflow page](https://stackoverflow.com/questions/77254985/executing-shacl-javascript-extension-via-org-topbraid-shacl-1-3-2/77256740#77256740).
 
 -> Take a look at the [SHACL-X](https://github.com/shacl-x) project ([Ashley Caselli](https://stackoverflow.com/users/24194661/ashley-caselli)). It's a fork of the TopBraid SHACL API version 1.3.2 where the support for SHACL-JS was reintroduced and additional features were added (such as the SHACL Python Extension). You can find examples on the docs and in the examples repository.
+-> Note FB: this code semmms to be _actively maintained_?
 
 
 
