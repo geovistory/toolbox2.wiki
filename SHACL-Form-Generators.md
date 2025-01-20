@@ -13,6 +13,23 @@ See also: [Dynamic SHACL. Unofficial Draft 07 November 2024](https://datashapes.
 But TopBraid isn't any more available ?! 
 
 
+### Form Generation using SHACL and DASH ([Holger Knublauch](http://knublauch.com/))
+
+**This appears to be extremely useful !**
+
+Latest editor's draft:    http://datashapes.org/forms.html
+
+Voir aussi les autres liens du site [https://datashapes.org/](https://datashapes.org/) ainsi que : 
+* **[DASH Data Shapes Vocabulary](https://datashapes.org/dash.html)** Unofficial Draft 30 September 2021
+
+
+
+
+### @hydrofoil/shaperone ­— SHACL Form generator
+
+* [Project's page](https://forms.hypermedia.app/#/)
+  * Links to GitHub, etc.
+  * Appears to be actively maintained
 
 
 ### SHACL Form React (Schimatos Project)
