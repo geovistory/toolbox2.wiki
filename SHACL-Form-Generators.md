@@ -1,6 +1,6 @@
-We list on this page existing libraries for automatic form generation from SHACL profiles
+We list on this page existing libraries for automatic form generation from SHACL profiles≤
 
-### SHACL JavaScript Extensions
+<br/>
 
 
 ### Form Generation using SHACL and DASH ([Holger Knublauch](http://knublauch.com/))
@@ -38,6 +38,9 @@ Voir aussi les autres liens du site [https://datashapes.org/](https://datashapes
   * Appears to be actively maintained
 
 <br/>
+
+### SHACL JavaScript Extensions
+
 W3C Working Group Note 30 May 2017
 [ https://www.w3.org/TR/shacl-js/]( https://www.w3.org/TR/shacl-js/)
 But apparently it was not continued ? Cf. the comments by Holger Knublauch [on this stackoverflow page](https://stackoverflow.com/questions/77254985/executing-shacl-javascript-extension-via-org-topbraid-shacl-1-3-2/77256740#77256740).
